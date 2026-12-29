@@ -26,6 +26,13 @@
 <body>
 <a class="skip pocket" href="#main">Skip to the good part</a>
 
+<fieldset class="looks js-only" id="looks">
+  <legend class="sr">The art style of the pictures on this page</legend>
+  <span class="ask" aria-hidden="true">See it in</span>
+  <label><input type="radio" name="look" value="flat" checked><span class="pocket"><img class="px" src="art/look-flat.png" width="32" height="32" alt="">Flat</span></label>
+  <label><input type="radio" name="look" value="2.5d"><span class="pocket"><img class="px" src="art/look-tilt.png" width="32" height="32" alt="">2.5D</span></label>
+</fieldset>
+
 <header class="cave stage">
   <h1><img class="px" src="art/logo.png" width="301" height="175" alt="Pocket Cavern"></h1>
   <p class="tag">Collect odd little creatures, take three of them down a dungeon, and fight on a floor that fights back.</p>
@@ -64,7 +71,7 @@
 <main id="main">
 <section class="wrap play">
   <div class="screen">
-    <video id="clip" src="media/play.mp4" poster="art/play.webp" width="1080" height="1080" muted loop playsinline controls preload="none" aria-label="Sixteen seconds of play, without sound: a zapped pool, a hatching friend, a lawn on fire, a slide over ice, and a jester hiding in toy boxes."></video>
+    <video id="clip" data-two src="media/play.mp4" poster="art/play.webp" width="1080" height="1080" muted loop playsinline controls preload="none" aria-label="Sixteen seconds of play, without sound: a zapped pool, a hatching friend, a lawn on fire, a slide over ice, and a jester hiding in toy boxes."></video>
     <button id="pause" class="pause pocket js-only" type="button">Play</button>
   </div>
   <div>
@@ -82,47 +89,47 @@
     <li style="--c:#b03a1c">
       <h3>The floor<br>fights too</h3>
       <p>Grass burns. Ice slides. Mud bakes. Steam turns into a storm. Stand somewhere sensible.</p>
-      <div class="pic"><img src="art/floor.webp" width="432" height="312" loading="lazy" alt="A fight in a burning garden: a salamander spits a ring of fire while flames close in from every side."></div>
+      <div class="pic"><img data-two src="art/floor.webp" width="432" height="312" loading="lazy" alt="A fight in a burning garden: a salamander spits a ring of fire while flames close in from every side."></div>
     </li>
     <li style="--c:#6834a0">
       <h3>Ring a bell,<br>make a friend</h3>
       <p>Wear a wild creature down, throw a Lure Bell and hope. Some of them have been waiting for you to ask.</p>
-      <div class="pic"><img src="art/friend.webp" width="432" height="312" loading="lazy" alt="A white rabbit pops out of a purple egg in a burst of light."></div>
+      <div class="pic"><img data-two src="art/friend.webp" width="432" height="312" loading="lazy" alt="A white rabbit pops out of a purple egg in a burst of light."></div>
     </li>
     <li style="--c:#955406">
       <h3>37 bosses.<br>All odd.</h3>
       <p>Each one marks where it will strike. So when it goes wrong, you know exactly whose fault it was.</p>
-      <div class="pic from-left"><img src="art/boss.webp" width="432" height="312" loading="lazy" alt="The Rubber Duchess, a giant duck in a powdered wig, sends a wave of hot water at a hedge creature."></div>
+      <div class="pic from-left"><img data-two src="art/boss.webp" width="432" height="312" loading="lazy" alt="The Rubber Duchess, a giant duck in a powdered wig, sends a wave of hot water at a hedge creature."></div>
     </li>
     <li style="--c:#186896">
       <h3>Water + zap<br>= oh no</h3>
       <p>Water carries a zap to everyone standing in it. Yes, everyone. Check your own feet first.</p>
-      <div class="pic"><img src="art/zap.webp" width="432" height="312" loading="lazy" alt="A yellow cat aims a zap at a pool of water with three creatures standing in it."></div>
+      <div class="pic"><img data-two src="art/zap.webp" width="432" height="312" loading="lazy" alt="A yellow cat zaps a pool of water, and all five creatures standing in it feel it."></div>
     </li>
     <li style="--c:#1c48a8">
       <h3>They grow up<br>so fast</h3>
       <p>One day it is a damp little capybara. The next it runs a spa. You will be proud, and slightly wet.</p>
-      <div class="pic"><img src="art/grow.webp" width="432" height="312" loading="lazy" alt="A capybara with a towel and an orange on its head bursts out of a wave as it evolves. Small blue fish leap past."></div>
+      <div class="pic"><img data-two src="art/grow.webp" width="432" height="312" loading="lazy" alt="A capybara with a towel and an orange on its head arrives in a great splash as it evolves."></div>
     </li>
     <li style="--c:#1f6b30">
       <h3>Winners<br>retire here</h3>
       <p>Win a run and your team moves to the Farm for good. Give them a paddling pool and a silly hat. They have earned it. Or trade one with a friend, if you can bear it.</p>
-      <div class="pic"><img src="art/farm.webp" width="432" height="312" loading="lazy" alt="The Farm: retired creatures play on a green lawn with a swing, a slide, a pool and a trampoline."></div>
+      <div class="pic"><img data-two src="art/farm.webp" width="432" height="312" loading="lazy" alt="The Farm: retired creatures play on a green lawn with a swing, a slide, a pool and a trampoline."></div>
     </li>
     <li style="--c:#0f6b66">
       <h3>No time?<br>Nine floors.</h3>
       <p>25 floors is a long way down. A quick run is nine, and still finds room for three bosses. The daily run is one dungeon a day, the same for everyone, and only your first try counts. No pressure.</p>
-      <div class="pic"><img src="art/quick.webp" width="432" height="312" loading="lazy" alt="A boss fight begins: the Kiln King, a crowned brick oven with a scowl, above the letters VS."></div>
+      <div class="pic"><img data-two src="art/quick.webp" width="432" height="312" loading="lazy" alt="The Kiln King, a crowned brick oven with a scowl, has just breathed fire. A small frog stands beside the steam. It says: Dodged!"></div>
     </li>
     <li style="--c:#9a2c62">
       <h3>Eleven very<br>odd rules</h3>
       <p>The floor is soap. Weak is strong. Somebody is holding a ticking parcel. Pick one odd rule for a run, and try to keep a straight face.</p>
-      <div class="pic"><img src="art/odd.webp" width="432" height="312" loading="lazy" alt="Under the rule Two for One, a small salamander faces the toad boss Big Grumble and two little copies of it."></div>
+      <div class="pic"><img data-two src="art/odd.webp" width="432" height="312" loading="lazy" alt="Under the rule Two for One, a small salamander faces the toad boss Big Grumble and two little copies of it."></div>
     </li>
     <li style="--c:#4a4f86">
       <h3>The cavern<br>stands up</h3>
-      <p>Tilt the map in Settings, and walls, trees and tall grass stand up around you. Even the lamps have shadows. Try not to stare at the wallpaper mid-fight.</p>
-      <div class="pic"><img src="art/tilt.webp" width="432" height="312" loading="lazy" alt="The tilted map: a snowy room with fir trees, a glowing lamp and a snow globe much bigger than the creatures next to it."></div>
+      <p>Tilt the map in Settings, and walls, trees and tall grass stand up around you. <span class="js-only">Or press 2.5D at the top of this page and watch them do it. </span>Try not to stare at the wallpaper mid-fight.</p>
+      <div class="pic"><img data-two src="art/tilt-tilt.webp" width="432" height="312" loading="lazy" alt="A toy room with a fort of letter blocks, and a small fiery salamander inside it."></div>
     </li>
   </ul>
 </section>
@@ -331,7 +338,7 @@
   <h2>The film</h2>
   <p class="lead">54 seconds, with music. There is a goose in it.</p>
   <div class="reel" id="reel">
-    <video src="media/film-wide.mp4" poster="art/film-wide.webp" width="1600" height="900" controls playsinline preload="none" aria-label="The Pocket Cavern film: creatures hatch, fight, grow up, meet bosses, dance and retire to the Farm."></video>
+    <video data-two src="media/film-wide.mp4" poster="art/film-wide.webp" width="1600" height="900" controls playsinline preload="none" aria-label="The Pocket Cavern film: creatures hatch, fight, grow up, meet bosses, dance and retire to the Farm."></video>
     <button class="go pocket js-only" type="button">Play the film</button>
   </div>
 </section>
