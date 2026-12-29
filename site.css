@@ -111,7 +111,7 @@ section{padding-block:64px 72px}
 .play p{color:var(--dim);margin-top:16px;max-width:32em}
 .play p.big{color:var(--paper);font-size:21px;line-height:1.45}
 
-/* 3. six reasons */
+/* 3. four reasons */
 .reasons{display:grid;gap:20px;margin-top:36px;justify-content:center;grid-template-columns:minmax(0,432px)}
 .reasons li{background:var(--c);overflow:hidden;display:flex;flex-direction:column;box-shadow:0 0 0 var(--p) var(--ink)}
 .reasons h3{font-size:40px;color:var(--cream);text-shadow:0 4px 0 var(--ink);padding:20px 20px 0}
@@ -204,8 +204,8 @@ section{padding-block:88px 96px}.arrows{display:flex}
 }
 @media(min-width:900px){.play{grid-template-columns:minmax(0,540px) 1fr;gap:64px}.doors{grid-template-columns:repeat(3,240px);gap:52px 72px;justify-content:space-between}
 footer .wrap{grid-template-columns:1fr auto;align-items:end}}
-@media(min-width:1180px){.reasons{grid-template-columns:repeat(3,minmax(0,366px))}}
-@media(min-width:1700px){:root{--p:4px}.cave h1 img{width:calc(43*13px);height:calc(25*13px)}.wrap{max-width:1380px}.reasons{grid-template-columns:repeat(3,432px)}
+@media(min-width:1700px){:root{--p:4px}.cave h1 img{width:calc(43*13px);height:calc(25*13px)}.wrap{max-width:1380px}
 .row{padding-inline:calc((100vw - 1340px)/2);scroll-padding:0 calc((100vw - 1340px)/2)}.play{grid-template-columns:648px 1fr}.screen{max-width:648px}}
+@media(min-width:360px) and (max-width:899px){.doors li:last-child{grid-column:1/-1;justify-self:center;width:calc(80*var(--p))}}
 @media(prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important;scroll-behavior:auto!important}
 .walker{left:62%}.walker.back{left:22%}.heart{display:none}}

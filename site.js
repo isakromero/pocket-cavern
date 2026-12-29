@@ -111,7 +111,7 @@ document.addEventListener("DOMContentLoaded", function () {
     label();
   }
 
-  /* Twelve creatures, each with one silly thing to do. */
+  /* Six creatures, each with one silly thing to do. */
   var row = document.getElementById("row"), told = document.getElementById("told");
   all(".room").forEach(function (room) {
     var sp = room.querySelector(".sprite"), say = room.querySelector(".say");
@@ -140,7 +140,7 @@ document.addEventListener("DOMContentLoaded", function () {
   });
   if (row) { row.addEventListener("scroll", ends, { passive: true }); addEventListener("resize", ends); ends(); }
 
-  /* Six doors. */
+  /* Three doors. */
   all(".doors li").forEach(function (li) {
     var b = li.querySelector(".door"), shut = b.getAttribute("aria-label"), img = b.querySelector("img"), alt = img.alt;
     function set(open) {
